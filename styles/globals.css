@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+    /* Base */
+    --font-size: 16px;
+    --radius: 1rem;
+    /* Colors */
+    --background: #f7faff;
+    --foreground: #232a3d;
+    /* Card & UI */
+    --card: #fff;
+    --card-foreground: #232a3d;
+    --card-hover: rgba(255, 255, 255, 0.12);
+    /* Primary - Electric Blue */
+    --primary: #232a3d;
+    --primary-foreground: #fff;
+    /* Secondary - Cool Gray */
+    --secondary: #eaf1fb;
+    --secondary-foreground: #232a3d;
+    /* Muted */
+    --muted: #6b7a90;
+    --muted-foreground: #bfcbe2;
+    /* Border & Effects */
+    --border: #eaf1fb;
+    --input: #eaf1fb;
+    --ring: rgba(59, 130, 246, 0.5);
+    font-family: 'IBM Plex Mono', 'Inter', 'Space Grotesk', 'sans-serif';
+}
+
+@layer base {
+    body {
+        @apply bg-[#f7faff] text-[#232a3d] font-mono;
+    }
+}
+
+@layer utilities {
+    .glassmorphism {
+        @apply bg-white border border-[#eaf1fb] rounded-xl shadow-lg;
+    }
+}
